@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295780288129",
+    "project_id": "sketch-board-firebase",
+    "storage_bucket": "sketch-board-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295780288129:android:3d675d66e7bbeae5792f80",
+        "android_client_info": {
+          "package_name": "com.example.sketch_board"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD48xOY-udAxvgwJWLqMBbejxzK5ymvj0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

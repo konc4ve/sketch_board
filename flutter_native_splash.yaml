@@ -1,0 +1,17 @@
+flutter_native_splash:
+  android: true
+  ios: true
+
+  # Цвет фона на время загрузки
+  color: "#8B00FF"
+
+  # Основное изображение или градиент
+  image: assets/images/background_gradient.png
+
+  # На Android 12+ отдельная настройка
+  android_12:
+    
+    image: assets/images/background_gradient.png
+    icon_background_color: "#ffffff"
+
+  fullscreen: true
