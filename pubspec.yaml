@@ -50,6 +50,7 @@ dependencies:
   icons_launcher: ^3.0.3
   image_gallery_saver_plus: ^4.0.1
   flutter_local_notifications: ^19.5.0
+  cached_network_image: ^3.4.1
 
 dev_dependencies:
   flutter_test:

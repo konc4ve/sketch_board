@@ -1,3 +1,4 @@
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:sketch_board/feature/gallery/domain/entities/drawing_entity.dart';
@@ -24,13 +25,20 @@ class DrawingCard extends StatelessWidget {
             tag: drawing.id,
             child: ClipRRect(
               borderRadius: BorderRadiusGeometry.circular(10),
-              child: Image.network(
-                drawing.imageUrl,
-                width: double.infinity,
+              child: CachedNetworkImage(
                 height: 150,
-            
                 fit: BoxFit.cover,
+                width: double.infinity,
+                imageUrl: drawing.imageUrl,
+                placeholder: (context, url) => CircularProgressIndicator(),
+                errorWidget: (context, url, error) => Icon(Icons.error),
               ),
+              // Image.network(
+              //   drawing.imageUrl,
+              //   width: double.infinity,
+              //   height: 150,
+              //   fit: BoxFit.cover,
+              // ),
             ),
           ),
           Text(drawing.title, style: TextStyle(color: Colors.white)),
